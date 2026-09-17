@@ -249,8 +249,23 @@ const MdxContent = styled.div`
 	line-height: 1.75;
 	color: ${colors.text.secondary};
 
-	p + p {
+	> * + * {
 		margin-top: 1rem;
+	}
+
+	ul {
+		display: grid;
+		gap: 0.65rem;
+		padding-inline-start: 1.25rem;
+		list-style: disc;
+	}
+
+	li {
+		padding-inline-start: 0.25rem;
+	}
+
+	li::marker {
+		color: ${colors.accent};
 	}
 `;
 
@@ -616,7 +631,8 @@ export function RobotPageContainer({
 						</RobotName>
 					</HeroSection>
 
-					<AboutSection>
+					<AboutSection aria-labelledby="robot-abilities-title">
+						<PanelTitle id="robot-abilities-title">Robot Abilities</PanelTitle>
 						<MdxContent>{content}</MdxContent>
 					</AboutSection>
 				</Card>
