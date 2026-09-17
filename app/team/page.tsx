@@ -80,19 +80,20 @@ const TeamPage = () => {
 	const router = useRouter();
 	// Define team leads and mentors data
 	const teamLeads = [
+		{ id: "noa-zrihan", name: "Noa Zrihan", role: "Team Captain | Community, Outreach & Media", image: blankPicture },
+		{ id: "naor-vana", name: "Naor Vana", role: "Robot Captain", image: blankPicture },
 		{ id: "elhay-journo", name: "Elhay Journo", role: "Software", image: blankPicture },
 		{ id: "ouriel-vana", name: "Ouriel Vana", role: "Electrical", image: blankPicture },
 		{ id: "gavriel-ilizirov", name: "Gavriel Ilizirov", role: "Mechanics", image: blankPicture },
-		{ id: "noa-zrihan", name: "Noa Zrihan", role: "Community, Outreach & Media", image: blankPicture },
 	];
 
 	const mentors = [
-		{ id: "shai-leib", name: "Shai Leib", role: "Lead Mentor & Mechanics", image: blankPicture },
+		{ id: "shai-leib", name: "Shai Leib", role: "Lead Mentor | Mechanics", image: blankPicture },
 		{ id: "kfir-nevo", name: "Kfir Nevo", role: "Community, Outreach & Media", image: blankPicture },
 		{ id: "tal-ben-amram", name: "Tal Ben Amram", role: "Software", image: blankPicture },
-		{ id: "jacob-nazarov", name: "Jacob Nazarov", role: "CAD", image: blankPicture },
+		{ id: "jacob-nazarov", name: "Jacob Nazarov", role: "CAD | Mechanics", image: blankPicture },
 		{ id: "adi-maymon", name: "Adi Maymon", role: "Electrical", image: blankPicture },
-		{ id: "ido-shoshani", name: "Ido Shoshani", role: "Strategy", image: blankPicture },
+		{ id: "ido-shoshani", name: "Ido Shoshani", role: "Strategy | Software", image: blankPicture },
 		{ id: "guy-pacha", name: "Guy Pacha", role: "Strategy", image: blankPicture },
 	];
 
@@ -101,7 +102,7 @@ const TeamPage = () => {
 			<Hero
 				images={['/assets/teamPicture2026.webp']}
 				title={<Image alt="Da Vinci 4744" className="_wordmark" priority src={DaVinciHeroTitle} />}
-				subtitle="Team" />
+				subtitle="Meet our team" />
 			<div className="_section">
 				<div className="_titles">
 					<h2 className="_title">Mentors</h2>
