@@ -1,6 +1,7 @@
+import Image from "next/image";
 import styled from "styled-components";
 import {colors, fontSizes, mQuery} from "@/styles/vars";
-import {IoBuildOutline, IoPersonOutline, IoTrophyOutline} from "react-icons/io5";
+import {IoPerson, IoTrophy} from "react-icons/io5";
 
 type HighlightCardProps = {
 	title: string;
@@ -50,22 +51,28 @@ const TeamHighlightsContainer = styled.div`
 		}
 	}
 `;
+
+const NinjasLogo = styled(Image)`
+	display: block;
+	filter: brightness(0) invert(1);
+`;
+
 export const TeamHighlights: React.FC = () => {
 	const highlights: HighlightItem[] = [
 		{
 			title: "Establishment",
 			description: "Da Vinci 4744 was founded in 2013 under the name Ninjas at Amal Sciences and Arts High School in Hadera. We began as a small team working out of a tiny storage room and have grown over the years into the team we are today.",
-			icon: <IoBuildOutline size={30}/>,
+			icon: <NinjasLogo src="/assets/NinjasLogo.svg" alt="Original Ninjas team logo" width={48} height={48}/>,
 		},
 		{
 			title: "Competitions",
 			description: "We’ve competed in 30 competitions throughout our history, with our most recent years being our most successful, showing how our team has grown since 2013.",
-			icon: <IoTrophyOutline size={30}/>,
+			icon: <IoTrophy size={36} color="white" aria-hidden="true"/>,
 		},
 		{
 			title: "Members",
 			description: "With our 12th-grade members moving on, we’re welcoming new teammates for the 2027 season! Join us at our recruitment events throughout October 2026.",
-			icon: <IoPersonOutline size={30}/>,
+			icon: <IoPerson size={36} color="white" aria-hidden="true"/>,
 		},
 	];
 
@@ -96,12 +103,9 @@ const IconBoxContainer = styled.div`
 		box-shadow: 0 0.75rem 1.5rem rgba(22, 38, 49, 0.16);
 		height: 5rem;
 		width: 5rem;
-		align-content: center;
-		text-align: center;
-
-		* {
-			margin: auto;
-		}
+		display: flex;
+		align-items: center;
+		justify-content: center;
 	}
 
 	> ._title {
