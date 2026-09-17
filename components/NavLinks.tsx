@@ -7,7 +7,6 @@ const NavLinksContainer = styled.div`
 	display: flex;
 	gap: 0.25rem;
 	margin: 0 1.5rem;
-	justify-content: center;
 	align-items: center;
 
 	> ._link {
