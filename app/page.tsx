@@ -70,8 +70,8 @@ const Home: React.FC = () => {
 					"/assets/robots/Peck.webp",
 				]}
 				title={<Image alt="Da Vinci 4744" className="_wordmark" priority src={DaVinciHeroTitle} />}
-				subtitle="We're the robotics team of Amal Hadera high school since 2013.<br/>
-					We're a passionate robotics team competing in FIRST. With creativity, innovation, and teamwork, we build more than robots – we build future leaders." />
+				subtitle="We’re Da Vinci 4744.<br />
+An FRC team from Hadera, Israel, designing, building, and programming robots since 2013 - and inspiring the next generation through STEM." />
 			<TeamHighlights/>
 			<FirstSection />
 			<SponsorsWrapper>

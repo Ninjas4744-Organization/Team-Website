@@ -53,19 +53,19 @@ const TeamHighlightsContainer = styled.div`
 export const TeamHighlights: React.FC = () => {
 	const highlights: HighlightItem[] = [
 		{
-			title: "Members",
-			description: "As of 2025, we have 25 members from middle school to senior year. These students are tasked with a variety of challenges that help them in the future, from raising budgets for our team to programming the robot from scratch.",
-			icon: <IoPersonOutline size={30}/>,
+			title: "Establishment",
+			description: "Da Vinci 4744 was founded in 2013 under the name Ninjas at Amal Sciences and Arts High School in Hadera. We began as a small team working out of a tiny storage room and have grown over the years into the team we are today.",
+			icon: <IoBuildOutline size={30}/>,
 		},
 		{
 			title: "Competitions",
-			description: "Throughout our journey, we have won multiple competitions such as the off-season 2022. Our most significant win was in 2016 when we won first place at the competition held by FRC in Israel, allowing us to compete against teams around the world at the international competition.",
+			description: "We’ve competed in 30 competitions throughout our history, with our most recent years being our most successful, showing how our team has grown since 2013.",
 			icon: <IoTrophyOutline size={30}/>,
 		},
 		{
-			title: "Establishment",
-			description: "Da Vinci 4744 was established in 2013 as Ninjas at the Amal sciences and arts school. We started as a small team and throughout the years we grew, now consisting of 20 young students from middle to high school.",
-			icon: <IoBuildOutline size={30}/>,
+			title: "Members",
+			description: "With our 12th-grade members moving on, we’re welcoming new teammates for the 2027 season! Join us at our recruitment events throughout October 2026.",
+			icon: <IoPersonOutline size={30}/>,
 		},
 	];
 
