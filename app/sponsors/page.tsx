@@ -100,10 +100,10 @@ export default function SponsorsPage() {
 			))}
 
 			<SponsorUs>
-				<h2>Sponsor us</h2>
+				<h2>Join the family!</h2>
 				<p>
-					Thanks for wanting to support Da Vinci 4744. Reach out at{" "}
-					<a href="mailto:ninjas4744@gmail.com">ninjas4744@gmail.com</a>.
+					If you're interested in joining our amazing family of sponsors,<br />
+					Please contact us at <a href="mailto:team@davinci4744.com">team@davinci4744.com</a>.
 				</p>
 			</SponsorUs>
 		</Page>
