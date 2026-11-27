@@ -71,7 +71,7 @@ export const TeamHighlights: React.FC = () => {
 		},
 		{
 			title: "Members",
-			description: "With our 12th-grade members moving on, we’re welcoming new teammates for the 2027 season! Join us at our recruitment events throughout October 2026.",
+			description: "Our team brings together 40 members with a shared passion for robotics. Together, we design, build, and compete, developing our skills and learning from every challenge along the way.",
 			icon: <IoPerson size={36} color="white" aria-hidden="true"/>,
 		},
 	];
