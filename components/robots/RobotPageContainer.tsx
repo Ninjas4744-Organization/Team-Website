@@ -483,9 +483,15 @@ const ResourceLink = styled.a`
 `;
 
 function RobotLinkIcon({ type }: { type?: 'code' | 'build-thread' | 'video' | 'other' }) {
-	if (type === 'code') return <FaCode aria-hidden="true" />;
-	if (type === 'build-thread') return <FaComments aria-hidden="true" />;
-	if (type === 'video') return <FaYoutube aria-hidden="true" />;
+	if (type === 'code') {
+		return <FaCode aria-hidden="true"/>;
+	}
+	if (type === 'build-thread') {
+		return <FaComments aria-hidden="true"/>;
+	}
+	if (type === 'video') {
+		return <FaYoutube aria-hidden="true"/>;
+	}
 	return <FaLink aria-hidden="true" />;
 }
 
